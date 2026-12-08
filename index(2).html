@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#101010">
+<meta name="description" content="Order BBQ, Karahi and Nihari from Nawab Foods, Shahi Bazaar, Sukkur.">
+<title>Nawab Foods — Sukkur</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Nastaliq+Urdu:wght@400;500&display=swap" rel="stylesheet">
+<style>:root {
+  font-family: 'DM Sans', Arial, sans-serif;
+  color: #f5f2ed;
+  background: #101010;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --bg: #101010;
+  --surface: #171717;
+  --surface-2: #1d1d1d;
+  --line: #343230;
+  --muted: #a29e99;
+  --orange: #ff7a00;
+  --white: #f5f2ed;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 92px; }
+body { margin: 0; min-width: 320px; background: var(--bg); }
+button, input, textarea { font: inherit; }
+button { cursor: pointer; }
+button:focus-visible, input:focus-visible, textarea:focus-visible, a:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
+.site-shell { min-height: 100vh; overflow: clip; padding-bottom: 0; }
+.site-shell:has(.sticky-cart) { padding-bottom: 75px; }
+.site-header { position: relative; z-index: 5; background: #101010; border-bottom: 1px solid #292725; }
+.header-inner { max-width: 1160px; min-height: 82px; padding: 0 34px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.brand { display: inline-flex; align-items: center; gap: 11px; color: var(--white); text-decoration: none; width: fit-content; }
+.brand-symbol { width: 37px; height: 37px; border: 1px solid var(--orange); color: var(--orange); display: grid; place-items: center; font-weight: 800; font-size: 19px; line-height: 1; }
+.brand-copy { display: flex; align-items: center; gap: 9px; }
+.brand-name { font-size: 19px; font-weight: 800; letter-spacing: -.8px; }
+.brand-name span { font-weight: 500; color: #c9c4bd; }
+.brand-urdu { font-family: 'Noto Nastaliq Urdu', serif; color: var(--orange); font-size: 19px; line-height: 1.4; padding-left: 9px; border-left: 1px solid #403a35; }
+.header-right { display: flex; align-items: center; gap: 28px; }
+.header-meta { color: #a9a39b; font-size: 11px; letter-spacing: .04em; }
+.header-meta span { color: var(--orange); padding: 0 5px; }
+.header-order { color: var(--white); background: transparent; border: 0; border-bottom: 1px solid var(--orange); padding: 8px 0; font-size: 12px; font-weight: 700; }
+.header-order span { color: var(--orange); margin-left: 8px; }
+.hero { position: relative; background: #151515; border-bottom: 1px solid #302d2a; }
+.hero-inner { max-width: 1160px; min-height: 440px; margin: 0 auto; padding: 76px 34px 72px; display: flex; align-items: center; justify-content: space-between; gap: 40px; }
+.hero-copy { max-width: 620px; }
+.eyebrow { display: flex; align-items: center; gap: 10px; color: #c1bbb3; font-size: 10px; font-weight: 700; letter-spacing: .19em; }
+.eyebrow-line { display: inline-block; width: 25px; height: 1px; background: var(--orange); }
+h1, h2, p { margin-top: 0; }
+.hero h1 { margin: 22px 0 0; font-size: clamp(54px, 7.2vw, 88px); line-height: .99; letter-spacing: -.075em; font-weight: 800; }
+.hero h1 span { color: var(--orange); }
+.hero-urdu { color: #ddd7d0; font-family: 'Noto Nastaliq Urdu', serif; font-size: 23px; margin: 11px 0 5px; }
+.hero-description { color: #b5b0a9; font-size: 17px; letter-spacing: -.02em; margin: 13px 0 29px; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 11px; }
+.button { border: 1px solid transparent; min-height: 47px; display: inline-flex; align-items: center; justify-content: center; gap: 22px; padding: 0 19px; font-size: 12px; font-weight: 800; letter-spacing: .015em; transition: background .16s ease, border-color .16s ease; }
+.button-primary { background: var(--orange); color: #111; }
+.button-primary:hover { background: #ff8b22; }
+.button-secondary { background: transparent; color: var(--white); border-color: #a34e08; }
+.button-secondary span { color: var(--orange); }
+.button-secondary:hover { background: #21170f; }
+.hero-signature { width: 300px; min-height: 255px; border-left: 1px solid #38332e; padding: 13px 0 13px 35px; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; }
+.signature-rule { height: 1px; width: 100%; background: #5b3a20; margin-bottom: 20px; }
+.signature-urdu { font-family: 'Noto Nastaliq Urdu', serif; color: var(--orange); font-size: 78px; line-height: 1.25; }
+.signature-word { color: #f0ece6; font-size: 19px; font-weight: 800; letter-spacing: .16em; margin-top: 5px; }
+.signature-caption { color: #89837c; font-size: 9px; letter-spacing: .2em; margin-top: 9px; }
+.signature-rule-short { width: 54px; margin: 22px 0 0; }
+.hero-bottomline { max-width: 1160px; margin: 0 auto; padding: 12px 34px; border-top: 1px solid #292725; display: flex; justify-content: space-between; color: #77716a; font-size: 9px; letter-spacing: .16em; }
+.section-wrap { max-width: 1088px; margin: 0 auto; padding-left: 34px; padding-right: 34px; }
+.menu-section { padding-top: 86px; padding-bottom: 92px; }
+.section-heading { display: flex; justify-content: space-between; align-items: flex-end; gap: 25px; }
+.section-heading h2, .checkout-intro h2 { margin: 16px 0 5px; font-size: clamp(43px, 5vw, 60px); line-height: 1; letter-spacing: -.07em; font-weight: 800; }
+.section-heading h2 span, .checkout-intro h2 span { color: var(--orange); }
+.section-subtitle { color: #a9a39b; font-size: 14px; margin: 11px 0 0; }
+.menu-note { padding-bottom: 5px; color: #a9a39b; font-size: 9px; line-height: 1.8; text-align: right; letter-spacing: .14em; }
+.menu-note span { color: #69645e; letter-spacing: .04em; }
+.category-tabs { display: flex; gap: 0; margin-top: 45px; border-bottom: 1px solid #45403a; overflow-x: auto; scrollbar-width: thin; scrollbar-color: #51483f transparent; }
+.category-tab { position: relative; flex: 0 0 auto; background: transparent; color: #938d85; border: 0; padding: 0 22px 17px 0; margin-right: 25px; font-size: 11px; font-weight: 800; letter-spacing: .045em; white-space: nowrap; }
+.category-tab::after { content: ''; position: absolute; left: 0; bottom: -1px; width: 0; height: 2px; background: var(--orange); transition: width .15s ease; }
+.category-tab.active { color: var(--white); }
+.category-tab.active::after { width: calc(100% - 22px); }
+.tab-index { color: var(--orange); font-size: 9px; margin-right: 9px; font-weight: 600; }
+.menu-list { margin-top: 22px; }
+.menu-list-heading { display: flex; justify-content: space-between; padding: 0 0 10px; color: #716b64; font-size: 9px; font-weight: 700; letter-spacing: .16em; }
+.menu-item { display: flex; justify-content: space-between; align-items: center; min-height: 76px; border-top: 1px solid #2e2b28; gap: 20px; }
+.menu-item:last-child { border-bottom: 1px solid #2e2b28; }
+.menu-item-name { color: #f0ede8; font-size: 14px; font-weight: 600; letter-spacing: -.015em; }
+.menu-item-price, .menu-item-option { color: #9b958d; font-size: 12px; margin-top: 6px; }
+.menu-item-option { margin-top: 3px; font-size: 10px; color: #807a73; }
+.menu-item-action { display: flex; align-items: center; gap: 17px; flex-shrink: 0; }
+.option-price { color: #d2ccc4; font-size: 12px; min-width: 66px; text-align: right; }
+.quantity-control { display: flex; align-items: center; height: 35px; border: 1px solid #49433d; }
+.quantity-button { width: 34px; height: 33px; background: transparent; border: 0; color: #c9c3bb; font-size: 18px; line-height: 1; }
+.quantity-button:disabled { color: #514d48; cursor: not-allowed; }
+.quantity-add { color: var(--orange); font-size: 20px; }
+.quantity-value { min-width: 22px; text-align: center; color: #e9e4dd; font-size: 12px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.menu-footnote { margin-top: 14px; color: #716b64; font-size: 10px; }
+.menu-footnote strong { color: var(--orange); }
+.checkout-section { background: #191817; border-top: 1px solid #302d2a; border-bottom: 1px solid #302d2a; }
+.checkout-inner { max-width: 1088px; margin: 0 auto; padding: 86px 34px 94px; display: grid; grid-template-columns: .82fr 1.18fr; gap: clamp(45px, 8vw, 110px); }
+.checkout-intro { padding-top: 8px; }
+.checkout-intro h2 { margin-top: 23px; font-size: clamp(46px, 5.3vw, 64px); }
+.checkout-intro > p { color: #a9a39b; font-size: 13px; line-height: 1.8; max-width: 290px; margin-top: 18px; }
+.checkout-callout { display: flex; align-items: center; gap: 12px; border-top: 1px solid #38332e; margin-top: 44px; padding-top: 15px; max-width: 280px; color: #8c857d; font-size: 10px; line-height: 1.5; }
+.callout-mark { color: var(--orange); font-size: 10px; font-weight: 800; }
+.checkout-form { background: #121212; border: 1px solid #36312c; padding: 28px 30px 25px; }
+.form-topline { display: flex; justify-content: space-between; border-bottom: 1px solid #37322c; padding-bottom: 17px; margin-bottom: 22px; color: #9e978f; font-size: 9px; font-weight: 700; letter-spacing: .14em; }
+.form-topline span:last-child { color: #77716a; font-weight: 500; }
+.form-field { margin-bottom: 17px; }
+.form-field label { display: block; color: #e7e2dc; font-size: 11px; font-weight: 700; margin-bottom: 8px; }
+.form-field label > span:first-child:not(.optional) { color: var(--orange); }
+.form-field label .optional { float: right; color: #79736c; font-size: 8px; letter-spacing: .1em; font-weight: 500; }
+.form-field input, .form-field textarea { display: block; width: 100%; background: #191919; border: 1px solid #38332e; border-radius: 0; color: var(--white); padding: 12px 13px; font-size: 12px; resize: vertical; min-height: 42px; }
+.form-field textarea { min-height: 74px; }
+.form-field input::placeholder, .form-field textarea::placeholder { color: #69635d; }
+.form-field input[aria-invalid="true"], .form-field textarea[aria-invalid="true"] { border-color: #b65b27; }
+.form-error { color: #ff9b68; font-size: 10px; margin: 6px 0 0; }
+.cart-error { margin: -11px 0 17px; }
+.checkout-summary { border-top: 1px solid #37322c; padding-top: 15px; margin-top: 22px; }
+.checkout-summary > div { display: flex; justify-content: space-between; align-items: center; color: #a59e96; font-size: 11px; margin-bottom: 10px; }
+.checkout-summary strong { color: #e9e4dd; font-weight: 700; }
+.checkout-summary .summary-total { color: #e9e4dd; margin-top: 15px; margin-bottom: 20px; }
+.summary-total strong { color: var(--orange); font-size: 20px; letter-spacing: -.04em; }
+.empty-cart-note { color: #a39a90; font-size: 10px; margin: 0 0 10px; }
+.submit-button { width: 100%; min-height: 50px; justify-content: space-between; padding: 0 17px; }
+.submit-button:disabled { background: #51402f; color: #b7a18b; cursor: not-allowed; }
+.form-privacy { text-align: center; color: #706a63; font-size: 9px; margin: 12px 0 0; }
+.site-footer { background: #101010; }
+.footer-main { max-width: 1088px; margin: 0 auto; padding: 48px 34px 43px; display: flex; justify-content: space-between; gap: 45px; }
+.footer-brand-block p { color: #827c75; font-size: 11px; line-height: 1.8; margin: 16px 0 0 48px; }
+.footer-details { display: grid; grid-template-columns: repeat(3, minmax(125px, 1fr)); gap: 32px; }
+.footer-label { color: var(--orange); font-size: 8px; font-weight: 800; letter-spacing: .15em; }
+.footer-detail p { color: #b0aaa2; font-size: 10px; line-height: 1.9; margin: 10px 0 0; }
+.footer-bottom { max-width: 1088px; margin: 0 auto; border-top: 1px solid #302d2a; padding: 15px 34px 19px; display: flex; justify-content: space-between; gap: 15px; color: #6e6861; font-size: 8px; letter-spacing: .11em; }
+.footer-rating { color: #eee7de; letter-spacing: .03em; font-size: 10px; }
+.footer-rating > span:first-child { color: var(--orange); }
+.review-count { color: #817a72; font-size: 9px; }
+.sticky-cart { position: fixed; z-index: 20; left: 0; right: 0; bottom: 0; background: #211b15; border-top: 1px solid #8a4b16; box-shadow: 0 -8px 28px rgba(0,0,0,.22); }
+.sticky-cart-inner { max-width: 1088px; min-height: 75px; margin: 0 auto; padding: 10px 34px; display: flex; align-items: center; gap: 22px; }
+.sticky-cart-info { display: flex; flex-direction: column; gap: 3px; }
+.cart-kicker { color: #b18a69; font-size: 8px; font-weight: 700; letter-spacing: .16em; }
+.sticky-cart-info strong { color: #f3eee7; font-size: 12px; }
+.sticky-cart-info strong span { color: var(--orange); padding: 0 3px; }
+.sticky-cart-total { margin-left: auto; color: var(--orange); font-size: 18px; font-weight: 800; letter-spacing: -.04em; white-space: nowrap; }
+.sticky-cart-button { background: var(--orange); border: 0; color: #111; font-size: 11px; font-weight: 800; padding: 14px 18px; min-width: 142px; display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+.sticky-cart-button:hover { background: #ff8b22; }
+
+@media (min-width: 1200px) {
+  .hero-inner { min-height: 470px; }
+}
+@media (max-width: 760px) {
+  html { scroll-padding-top: 72px; }
+  .header-inner { min-height: 70px; padding: 0 20px; }
+  .brand-symbol { width: 33px; height: 33px; }
+  .brand-name { font-size: 17px; }
+  .brand-urdu { font-size: 17px; }
+  .header-right { gap: 0; }
+  .header-meta { display: none; }
+  .header-order { font-size: 11px; }
+  .hero-inner { min-height: 370px; padding: 64px 22px 57px; }
+  .hero h1 { font-size: clamp(52px, 13vw, 76px); }
+  .hero-description { font-size: 15px; }
+  .hero-signature { width: 160px; min-height: 200px; padding-left: 20px; }
+  .signature-urdu { font-size: 57px; }
+  .signature-word { font-size: 12px; }
+  .signature-caption { font-size: 7px; letter-spacing: .12em; }
+  .hero-bottomline { padding: 11px 22px; }
+  .section-wrap { padding-left: 22px; padding-right: 22px; }
+  .menu-section { padding-top: 66px; padding-bottom: 76px; }
+  .category-tabs { margin-top: 34px; }
+  .category-tab { margin-right: 19px; padding-right: 18px; font-size: 10px; }
+  .category-tab.active::after { width: calc(100% - 18px); }
+  .menu-item { min-height: 72px; gap: 12px; }
+  .menu-item-name { font-size: 13px; }
+  .menu-item-action { gap: 9px; }
+  .option-price { min-width: 56px; font-size: 11px; }
+  .quantity-button { width: 30px; }
+  .checkout-inner { padding: 66px 22px 75px; grid-template-columns: 1fr; gap: 34px; }
+  .checkout-intro h2 { font-size: 52px; }
+  .checkout-callout { margin-top: 25px; }
+  .checkout-form { padding: 24px 21px 21px; }
+  .footer-main { padding: 40px 22px 35px; flex-direction: column; gap: 34px; }
+  .footer-details { gap: 18px; }
+  .footer-bottom { padding: 14px 22px 19px; }
+  .site-shell:has(.sticky-cart) { padding-bottom: 70px; }
+  .sticky-cart-inner { min-height: 70px; padding: 9px 18px; gap: 12px; }
+  .sticky-cart-total { font-size: 16px; }
+  .sticky-cart-button { padding: 13px 12px; min-width: 126px; font-size: 10px; }
+}
+@media (max-width: 430px) {
+  .hero-signature { width: 112px; min-height: 170px; padding-left: 13px; }
+  .signature-urdu { font-size: 43px; }
+  .signature-word { font-size: 9px; letter-spacing: .1em; }
+  .signature-caption { font-size: 6px; }
+  .hero-inner { gap: 8px; }
+  .hero h1 { font-size: 49px; }
+  .hero-urdu { font-size: 19px; }
+  .hero-description { font-size: 13px; }
+  .button { min-height: 43px; padding: 0 13px; gap: 12px; font-size: 10px; }
+  .section-heading { align-items: flex-start; }
+  .menu-note { display: none; }
+  .menu-item-name { max-width: 205px; line-height: 1.4; }
+  .menu-list-heading { font-size: 8px; }
+  .quantity-control { height: 33px; }
+  .quantity-button { height: 31px; width: 27px; }
+  .quantity-value { min-width: 18px; }
+  .footer-details { grid-template-columns: 1fr 1fr; }
+  .footer-detail:last-child { grid-column: 1 / -1; }
+  .footer-bottom { flex-wrap: wrap; font-size: 7px; }
+  .sticky-cart-info strong { font-size: 10px; }
+  .cart-kicker { font-size: 7px; }
+  .sticky-cart-inner { gap: 9px; }
+  .sticky-cart-total { font-size: 14px; }
+  .sticky-cart-button { min-width: 113px; padding: 12px 9px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}
+
+/* Standalone HTML build refinements */
+html { scroll-behavior: smooth; }
+input, textarea { width:100%; }
+.form-error { color:#ff9b59; font-size:11px; margin:7px 0 0; }
+[aria-invalid="true"] { border-color:#ff7a00 !important; }
+.submit-button:disabled { opacity:.45; cursor:not-allowed; }
+.sticky-cart { position:fixed; z-index:20; left:0; right:0; bottom:0; background:#201b17; border-top:1px solid #6a3a18; box-shadow:0 -8px 24px rgba(0,0,0,.22); }
+.empty-cart-note { color:#a9a39b; font-size:11px; margin:10px 0; }
+</style>
+</head>
+<body>
+<div class="site-shell" id="top">
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="#top" aria-label="Nawab Foods home"><span class="brand-symbol">N</span><span class="brand-copy"><span class="brand-name">Nawab <span>Foods</span></span><span class="brand-urdu" lang="ur">نواب</span></span></a>
+<div class="header-right"><div class="header-meta">Shahi Bazaar, Sukkur <span>·</span> Opens 4:30 PM <span>·</span> Cash Only</div><button class="header-order" type="button" data-scroll="checkout">Order Now <span>↗</span></button></div>
+</div></header>
+<main>
+<section class="hero"><div class="hero-inner"><div class="hero-copy"><div class="eyebrow"><span class="eyebrow-line"></span> SUKKUR, PAKISTAN</div><h1>Nawab <span>Foods.</span></h1><p class="hero-urdu" lang="ur">ذائقہ جو یاد رہ جائے</p><p class="hero-description">Sukkur ka Mashoor BBQ, Karahi &amp; Nihari.</p><div class="hero-actions"><button class="button button-primary" type="button" data-scroll="menu">Menu Dekhen <span>↓</span></button><button class="button button-secondary" type="button" data-scroll="checkout">Order Karen <span>↗</span></button></div></div>
+<div class="hero-signature" aria-hidden="true"><div class="signature-rule"></div><div class="signature-urdu" lang="ur">نواب</div><div class="signature-word">NAWAB FOODS</div><div class="signature-caption">BBQ · KARAHI · NIHARI</div><div class="signature-rule signature-rule-short"></div></div></div><div class="hero-bottomline"><span>GOOD FOOD. HONEST FLAVOUR.</span><span>01 / 04</span></div></section>
+<section class="menu-section section-wrap" id="menu"><div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> FROM OUR KITCHEN</div><h2>Our <span>Menu</span></h2><p class="section-subtitle">Freshly prepared. Full of flavour.</p></div><div class="menu-note">SELECT YOUR FAVOURITES<br><span>Prices in Pakistani Rupees</span></div></div>
+<div class="category-tabs" id="category-tabs" role="tablist" aria-label="Menu categories"></div><div class="menu-list" id="menu-list" role="tabpanel"></div><div class="menu-footnote">Tap <strong>+</strong> to add an item to your order. You can adjust quantities anytime.</div></section>
+<section class="checkout-section" id="checkout"><div class="checkout-inner"><div class="checkout-intro"><div class="eyebrow"><span class="eyebrow-line"></span> JUST A FEW DETAILS</div><h2>Complete<br><span>Your Order.</span></h2><p>Share your details and we’ll pass your order to Nawab Foods on WhatsApp.</p><div class="checkout-callout"><span class="callout-mark">01</span><span>Orders are confirmed directly by the restaurant.</span></div></div>
+<form class="checkout-form" id="checkout-form" novalidate><div class="form-topline"><span>DELIVERY DETAILS</span><span>* REQUIRED</span></div><p class="form-error cart-error" id="cart-error" hidden></p>
+<div class="form-field"><label for="customer-name">Full Name <span>*</span></label><input id="customer-name" type="text" autocomplete="name" placeholder="Enter your full name"><p class="form-error" id="name-error" hidden></p></div>
+<div class="form-field"><label for="customer-phone">Mobile Number <span>*</span></label><input id="customer-phone" type="tel" autocomplete="tel" placeholder="03XX XXXXXXX"><p class="form-error" id="phone-error" hidden></p></div>
+<div class="form-field"><label for="customer-address">Delivery Address <span>*</span></label><textarea id="customer-address" rows="3" autocomplete="street-address" placeholder="House, street, area and nearby landmark"></textarea><p class="form-error" id="address-error" hidden></p></div>
+<div class="form-field"><label for="customer-note">Additional Note <span class="optional">OPTIONAL</span></label><textarea id="customer-note" rows="2" placeholder="Anything else we should know?"></textarea></div>
+<div class="checkout-summary"><div><span>Your order</span><strong id="summary-count">0 items</strong></div><div class="summary-total"><span>Total</span><strong id="summary-total">Rs 0</strong></div></div><p class="empty-cart-note" id="empty-cart-note">Add at least one item from the menu to continue.</p>
+<button class="button button-primary submit-button" id="submit-button" type="submit" disabled>WhatsApp Par Order Bhejen <span>↗</span></button><p class="form-privacy">Your order details open in WhatsApp. No online payment is taken here.</p></form></div></section>
+</main>
+<footer class="site-footer"><div class="footer-main"><div class="footer-brand-block"><a class="brand" href="#top"><span class="brand-symbol">N</span><span class="brand-copy"><span class="brand-name">Nawab <span>Foods</span></span><span class="brand-urdu" lang="ur">نواب</span></span></a><p>Good food, familiar flavours.<br>Proudly serving Sukkur.</p></div><div class="footer-details"><div class="footer-detail"><span class="footer-label">FIND US</span><p>MVVC+W8H, Masoom Shah,<br>Sukkur, Pakistan</p></div><div class="footer-detail"><span class="footer-label">CALL</span><p>0332-3162020<br>0310-1373103</p></div><div class="footer-detail"><span class="footer-label">HOURS &amp; SERVICE</span><p>Daily 4:30 PM – Late Night<br>Cash Only</p></div></div></div><div class="footer-bottom"><span>NAWAB FOODS · SUKKUR</span><span class="footer-rating">4.1 <span>★</span> <span class="review-count">(418 Reviews)</span></span><span>© <span id="year"></span> Nawab Foods</span></div></footer>
+<div class="sticky-cart" id="sticky-cart" hidden><div class="sticky-cart-inner"><div class="sticky-cart-info"><span class="cart-kicker">YOUR ORDER</span><strong>Cart <span>·</span> <span id="cart-count">0 Items</span></strong></div><div class="sticky-cart-total" id="cart-total">Rs 0</div><button type="button" class="sticky-cart-button" data-scroll="checkout">Order Karen <span>→</span></button></div></div>
+</div>
+<script>
+const categories = [{"id": "bbq", "label": "BAR B-Q", "items": [{"id": "chicken-malai-tikka", "name": "Chicken Malai Tikka", "price": 500, "optionLabel": null}, {"id": "chicken-tikka-chest", "name": "Chicken Tikka Chest", "price": 450, "optionLabel": null}, {"id": "chicken-tikka-leg", "name": "Chicken Tikka Leg", "price": 410, "optionLabel": null}, {"id": "chicken-boti-boneless", "name": "Chicken Boti Boneless (16 pcs)", "price": 650, "optionLabel": null}, {"id": "chicken-malai-boti", "name": "Chicken Malai Boti (16 pcs)", "price": 700, "optionLabel": null}, {"id": "beef-bihari-boti", "name": "Beef Bihari Boti (16 pcs)", "price": 500, "optionLabel": null}, {"id": "seekh-kabab", "name": "Seekh Kabab (4 pcs)", "price": 400, "optionLabel": null}, {"id": "gola-kabab", "name": "Gola Kabab (4 pcs)", "price": 500, "optionLabel": null}, {"id": "chicken-kabab", "name": "Chicken Kabab (4 pcs)", "price": 650, "optionLabel": null}]}, {"id": "karahi-nihari", "label": "KARAHI & NIHARI", "items": [{"id": "chicken-karahi", "name": "Chicken Karahi", "price": 2000, "optionLabel": null}, {"id": "chicken-white-karahi", "name": "Chicken White Karahi", "price": 3200, "optionLabel": null}, {"id": "single-nihari", "name": "Single Nihari", "price": 350, "optionLabel": null}, {"id": "single-nihari-half-maghaz", "name": "Single Nihari Half Maghaz", "price": 700, "optionLabel": null}, {"id": "fry-nihari", "name": "Fry Nihari", "price": 400, "optionLabel": null}, {"id": "maghaz-fry-tomato", "name": "Maghaz Fry Tomato", "price": 650, "optionLabel": null}, {"id": "single-nihari-full-maghaz", "name": "Single Nihari Full Maghaz", "price": 1000, "optionLabel": null}]}, {"id": "rolls", "label": "ROLLS", "items": [{"id": "chicken-roll-boneless", "name": "Chicken Roll Boneless", "price": 450, "optionLabel": null}, {"id": "chicken-malai-boti-roll", "name": "Chicken Malai Boti Roll", "price": 450, "optionLabel": null}, {"id": "chicken-kabab-roll", "name": "Chicken Kabab Roll", "price": 450, "optionLabel": null}, {"id": "beef-kabab-roll", "name": "Beef Kabab Roll", "price": 350, "optionLabel": null}, {"id": "beef-boti-roll", "name": "Beef Boti Roll", "price": 350, "optionLabel": null}]}, {"id": "sides", "label": "PARATHA & SIDES", "items": [{"id": "poori-paratha", "name": "Poori Paratha", "price": 90, "optionLabel": null}, {"id": "chapati", "name": "Chapati", "price": 20, "optionLabel": null}, {"id": "halwa-suji", "name": "Halwa Suji", "price": 60, "optionLabel": null}, {"id": "raita", "name": "Raita", "price": 80, "optionLabel": null}, {"id": "salad", "name": "Salad", "price": 50, "optionLabel": null}, {"id": "cold-drink-70", "name": "Cold Drink", "price": 70, "optionLabel": "Rs 70"}, {"id": "cold-drink-200", "name": "Cold Drink", "price": 200, "optionLabel": "Rs 200"}]}];
+const WHATSAPP_NUMBER = '923323162020';
+let activeCategory = categories[0].id;
+const cart = {};
+const money = value => 'Rs ' + Number(value).toLocaleString('en-PK');
+const allItems = categories.flatMap(category => category.items);
+const $ = id => document.getElementById(id);
+function selectedItems(){ return allItems.filter(item => (cart[item.id] || 0) > 0).map(item => ({...item, quantity:cart[item.id]})); }
+function totals(){ const items=selectedItems(); return {items, count:items.reduce((n,item)=>n+item.quantity,0), total:items.reduce((n,item)=>n+item.price*item.quantity,0)}; }
+function renderTabs(){ $('category-tabs').innerHTML = categories.map((category,index)=>`<button type="button" role="tab" aria-selected="${activeCategory===category.id}" class="category-tab ${activeCategory===category.id?'active':''}" data-category="${category.id}"><span class="tab-index">0${index+1}</span>${category.label}</button>`).join(''); }
+function renderMenu(){ const category=categories.find(c=>c.id===activeCategory)||categories[0]; $('menu-list').innerHTML=`<div class="menu-list-heading"><span>${category.label}</span><span>PRICE / ADD</span></div>`+category.items.map(item=>{const qty=cart[item.id]||0;const name=item.name;const shownName=item.id.startsWith('cold-drink')?'Cold Drink':name;return `<div class="menu-item"><div class="menu-item-main"><div class="menu-item-name">${shownName}</div>${item.optionLabel?`<div class="menu-item-option">${item.optionLabel}</div>`:`<div class="menu-item-price">${money(item.price)}</div>`}</div><div class="menu-item-action">${item.optionLabel?`<span class="option-price">${money(item.price)}</span>`:''}<div class="quantity-control" aria-label="${shownName} quantity"><button type="button" class="quantity-button" data-qty="-1" data-id="${item.id}" ${qty===0?'disabled':''} aria-label="Remove one ${shownName}">−</button><span class="quantity-value" aria-live="polite">${qty}</span><button type="button" class="quantity-button quantity-add" data-qty="1" data-id="${item.id}" aria-label="Add one ${shownName}">+</button></div></div></div>`}).join(''); }
+function renderCart(){const {count,total}=totals();$('sticky-cart').hidden=count===0;$('cart-count').textContent=`${count} ${count===1?'Item':'Items'}`;$('cart-total').textContent=money(total);$('summary-count').textContent=`${count} ${count===1?'item':'items'}`;$('summary-total').textContent=money(total);$('submit-button').disabled=count===0;$('empty-cart-note').hidden=count>0;}
+function render(){renderTabs();renderMenu();renderCart();}
+document.addEventListener('click',event=>{const tab=event.target.closest('[data-category]');if(tab){activeCategory=tab.dataset.category;render();return;}const qtyButton=event.target.closest('[data-qty]');if(qtyButton){const id=qtyButton.dataset.id;cart[id]=Math.max(0,(cart[id]||0)+Number(qtyButton.dataset.qty));if(cart[id]===0)delete cart[id];render();return;}const scrollButton=event.target.closest('[data-scroll]');if(scrollButton){$(scrollButton.dataset.scroll)?.scrollIntoView({behavior:'smooth',block:'start'});}});
+function setError(field,message){const input=$(field==='name'?'customer-name':field==='phone'?'customer-phone':field==='address'?'customer-address':'');const el=$(field+'-error');if(el){el.textContent=message;el.hidden=!message;}if(input)input.setAttribute('aria-invalid',message?'true':'false');}
+$('checkout-form').addEventListener('submit',event=>{event.preventDefault();const {items,count,total}=totals();let valid=true;$('cart-error').hidden=true;if(!count){$('cart-error').textContent='Please add at least one item to your order.';$('cart-error').hidden=false;valid=false;}
+const name=$('customer-name').value.trim(),phone=$('customer-phone').value.trim(),address=$('customer-address').value.trim(),note=$('customer-note').value.trim();
+setError('name',name?'':'Please enter your full name.');if(!name)valid=false;
+const phoneValid=/^[+\d][\d\s()-]{6,18}$/.test(phone);setError('phone',!phone?'Please enter your mobile number.':!phoneValid?'Please enter a valid mobile number.':'');if(!phone||!phoneValid)valid=false;
+setError('address',address?'':'Please enter your delivery address.');if(!address)valid=false;if(!valid)return;
+const lines=['NEW ORDER - Nawab Foods','',`Name: ${name}`,`Phone: ${phone}`,`Address: ${address}`,'',...items.map(item=>`${item.quantity}x ${item.name} - ${money(item.price*item.quantity)}`),'',`Total: ${money(total)}`];if(note)lines.push('',`Note: ${note}`);const url=`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`;window.open(url,'_blank','noopener,noreferrer');
+});
+['customer-name','customer-phone','customer-address'].forEach(id=>$(id).addEventListener('input',()=>{const field=id.replace('customer-','');setError(field,'');}));
+$('year').textContent=new Date().getFullYear();render();
+</script>
+</body></html>
